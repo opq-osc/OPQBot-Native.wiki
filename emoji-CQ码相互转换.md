@@ -22,6 +22,7 @@ foreach (var a in result)
 ```
 ### CQ码转换Emoji
 ```CSharp
+//item是CQ码
 int src = Convert.ToInt32(item.Items["id"]);
 text = text.Replace(item.ToSendString(), Encoding.UTF32.GetString(BitConverter.GetBytes(src)));
 ```
