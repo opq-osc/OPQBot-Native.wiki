@@ -15,9 +15,9 @@
 0.0.0.0表示本地，8888表示通信的端口，SocketIO可以直接通过`http://127.0.0.1:8888/`连接到框架，与框架通信。
 此处的端口也可以修改，如果此端口被占用可以修改此处的配置来更换框架映射的端口<br>
 三、下载兼容框架
-https://github.com/Hellobaka/OPQBot-Native/releases/latest
-![下载说明](https://i.loli.net/2020/12/10/VQt7CaMrGnNAFLZ.png)
-来到最新的框架下载页，下载`MainCode.zip`并解压
+https://github.com/Hellobaka/OPQBot-Native/releases/latest<br>
+![下载说明](https://i.loli.net/2020/12/10/VQt7CaMrGnNAFLZ.png)<br>
+来到最新的框架下载页，下载`MainCode.zip`并解压<br>
 四、启动框架
 1. 进入解压文件夹，双击启动`Lancher.exe`，一般是不需要管理员权限<br>
 ![启动](https://i.loli.net/2020/12/10/fNE2aSBUyobWTHq.png)<br>
